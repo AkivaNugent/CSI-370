@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\__ACADEMIC\\School-Work\\CSI-370\\__csi370RUNNING\\Main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A3B3F7D-B5DF-4988-A756-33322320281C}|Main\\Main.vcxproj|C:\\__ACADEMIC\\School-Work\\CSI-370\\__csi370RUNNING\\Main\\Main\\csi370m10a2.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{7A3B3F7D-B5DF-4988-A756-33322320281C}|Main\\Main.vcxproj|solutionrelative:Main\\csi370m10a2.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 114,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "csi370m10a2.asm",
+              "DocumentMoniker": "C:\\__ACADEMIC\\School-Work\\CSI-370\\__csi370RUNNING\\Main\\Main\\csi370m10a2.asm",
+              "RelativeDocumentMoniker": "Main\\csi370m10a2.asm",
+              "ToolTip": "C:\\__ACADEMIC\\School-Work\\CSI-370\\__csi370RUNNING\\Main\\Main\\csi370m10a2.asm",
+              "RelativeToolTip": "Main\\csi370m10a2.asm",
+              "ViewState": "AgIAADEAAAAAAAAAAAAmwEMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-30T18:44:35.562Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

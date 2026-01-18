@@ -1,0 +1,60 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\__ACADEMIC\\School-Work\\CSI-370\\csi370a6\\csi270a6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CFADEB4E-9D2F-4076-9C32-2D4513F8915D}|Project1\\Project1.vcxproj|C:\\__ACADEMIC\\School-Work\\CSI-370\\csi370a6\\csi270a6\\Project1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CFADEB4E-9D2F-4076-9C32-2D4513F8915D}|Project1\\Project1.vcxproj|solutionrelative:Project1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFADEB4E-9D2F-4076-9C32-2D4513F8915D}|Project1\\Project1.vcxproj|C:\\__ACADEMIC\\School-Work\\CSI-370\\csi370a6\\csi270a6\\Project1\\code.asm||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{CFADEB4E-9D2F-4076-9C32-2D4513F8915D}|Project1\\Project1.vcxproj|solutionrelative:Project1\\code.asm||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 148,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "code.asm",
+              "DocumentMoniker": "C:\\__ACADEMIC\\School-Work\\CSI-370\\csi370a6\\csi270a6\\Project1\\code.asm",
+              "RelativeDocumentMoniker": "Project1\\code.asm",
+              "ToolTip": "C:\\__ACADEMIC\\School-Work\\CSI-370\\csi370a6\\csi270a6\\Project1\\code.asm",
+              "RelativeToolTip": "Project1\\code.asm",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-02T20:56:03.596Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 252,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\__ACADEMIC\\School-Work\\CSI-370\\csi370a6\\csi270a6\\Project1\\main.cpp",
+              "RelativeDocumentMoniker": "Project1\\main.cpp",
+              "ToolTip": "C:\\__ACADEMIC\\School-Work\\CSI-370\\csi370a6\\csi270a6\\Project1\\main.cpp",
+              "RelativeToolTip": "Project1\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-02T20:55:32.276Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
